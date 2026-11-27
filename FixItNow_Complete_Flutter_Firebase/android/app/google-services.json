@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "609729110480",
+    "project_id": "fixitnow-d5758",
+    "storage_bucket": "fixitnow-d5758.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609729110480:android:cbe6b491277925e0bed9d5",
+        "android_client_info": {
+          "package_name": "com.example.fix_it_now"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWZERcovnSEab9VMXkINCm8jWePQkqx4U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
